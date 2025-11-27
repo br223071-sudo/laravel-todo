@@ -3,7 +3,7 @@ FROM php:8.1.2-apache
 ENV LANG C.UTF-8
 ENV COMPOSER_ALLOW_SUPERUSER 1
 
-EXPOSE 5173
+EXPOSE 8000
 
 COPY php.ini /usr/local/etc/php/
 COPY *.conf /etc/apache2/sites-enabled/

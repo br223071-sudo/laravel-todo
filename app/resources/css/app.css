@@ -1,0 +1,51 @@
+<link rel="stylesheet" href="{{ asset('css/app.css') }}">
+
+.header-green {
+    color: #5a7f71;
+    font-weight: bold;
+}
+
+.btn-green {
+    background-color: #7BAE94;
+    border: none;
+    color: white;
+}
+
+.btn-green:hover {
+    background-color: #6aa788;
+}
+
+.btn-orange {
+    background-color: #f4a261;
+    border: none;
+    color: white;
+}
+
+.btn-orange:hover {
+    background-color: #e68a44;
+}
+
+.btn-blue {
+    background-color: #6cb2eb;
+    border: none;
+    color: white;
+}
+
+.btn-blue:hover {
+    background-color: #4ea5e0;
+}
+
+.card {
+    border-radius: 12px;
+    background-color: #d9e6df;
+    border: none;
+}
+
+.card-header, .card-footer {
+    background-color: #c3d6cd;
+    border: none;
+}
+
+body {
+    background-color: #f5f8f7;
+}
